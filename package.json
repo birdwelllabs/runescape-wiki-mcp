@@ -71,11 +71,11 @@
     "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
     "jest": "^30.5.2",
-    "nock": "^15.0.6",
+    "nock": "^15.0.7",
     "ts-jest": "^29.4.15",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.169.1"
   },
   "engines": {
     "node": ">=20.0.0"
